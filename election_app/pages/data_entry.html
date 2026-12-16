@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-secondary-fixed-variant":"#3c475a","on-primary":"#ffffff","surface-bright":"#faf8ff","inverse-on-surface":"#eef0ff","on-surface":"#131b2e","error":"#ba1a1a","on-error-container":"#93000a","on-primary-fixed-variant":"#005049","secondary-container":"#d5e0f8","tertiary-container":"#248279","background":"#faf8ff","on-tertiary-fixed-variant":"#00504a","surface-container-high":"#e2e7ff","on-secondary-container":"#586377","on-background":"#131b2e","on-primary-fixed":"#00201d","surface-tint":"#006a61","primary-fixed-dim":"#6bd8cb","surface-container":"#eaedff","surface-variant":"#dae2fd","surface":"#faf8ff","on-tertiary-container":"#f3fffc","secondary-fixed":"#d8e3fb","surface-dim":"#d2d9f4","primary-container":"#008378","on-error":"#ffffff","on-secondary":"#ffffff","surface-container-low":"#f2f3ff","outline":"#6d7a77","tertiary":"#006860","secondary-fixed-dim":"#bcc7de","tertiary-fixed-dim":"#80d5cb","on-surface-variant":"#3d4947","surface-container-highest":"#dae2fd","outline-variant":"#bcc9c6","on-secondary-fixed":"#111c2d","inverse-surface":"#283044","on-primary-container":"#f4fffc","on-tertiary-fixed":"#00201d","on-tertiary":"#ffffff","secondary":"#545f73","inverse-primary":"#6bd8cb","error-container":"#ffdad6","surface-container-lowest":"#ffffff","primary-fixed":"#89f5e7","primary":"#00685f","tertiary-fixed":"#9cf2e8"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"margin-md":"1.5rem","space-lg":"1rem","gutter":"1rem","margin":"1rem","space-xl":"1.5rem","space-md":"0.75rem","margin-lg":"2rem","gutter-lg":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem"},"fontFamily":{"label-mono-lg":["JetBrains Mono"],"headline-lg":["Inter"],"body-sm":["Inter"],"headline-sm":["Inter"],"display-lg-mobile":["Inter"],"label-mono-sm":["JetBrains Mono"],"body-md":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"display-lg":["Inter"],"label-mono-md":["JetBrains Mono"]},"fontSize":{"label-mono-lg":["16px",{"lineHeight":"22px","fontWeight":"500"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-mono-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"400"}],"display-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.025em","fontWeight":"700"}],"label-mono-md":["13px",{"lineHeight":"18px","fontWeight":"500"}]}}}}</script><title>Election Results Database</title></head><body class="bg-surface text-on-surface font-body-md antialiased"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="h-16 px-space-xl flex items-center gap-space-md"><div class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">how_to_vote</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-tight">Ghana Election Analytics</span><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant uppercase tracking-wider">Research &amp; Policy Institute</span></div></div><div class="px-space-md py-space-sm"><nav class="flex flex-col gap-space-xs" data-active-classes="bg-secondary-container text-on-secondary-container font-headline-sm font-semibold rounded-lg"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="election-analytics-dashboard" href="/"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-body-md text-body-md">Dashboard</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="constituency-results" href="/constituencies"><span class="material-symbols-outlined text-[20px]">map</span><span class="font-body-md text-body-md">Constituencies</span></a><a  class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="polling-stations" href="/polling-stations"><span class="material-symbols-outlined text-[20px]">where_to_vote</span><span class="font-body-md text-body-md">Polling Stations</span></a><a  class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="candidates" href="/candidates"><span class="material-symbols-outlined text-[20px]">badge</span><span class="font-body-md text-body-md">Candidates</span></a><a  class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="political-parties" href="/political-parties"><span class="material-symbols-outlined text-[20px]">groups</span><span class="font-body-md text-body-md">Political Parties</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="results" href="/constituencies"><span class="material-symbols-outlined text-[20px]">how_to_vote</span><span class="font-body-md text-body-md">Results</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="voting-pattern-analysis" href="/analysis"><span class="material-symbols-outlined text-[20px]">query_stats</span><span class="font-body-md text-body-md">Analysis</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm transition-colors bg-secondary-container text-on-secondary-container font-headline-sm font-semibold rounded-lg" data-path="data-entry" href="/data-entry"><span class="material-symbols-outlined text-[20px]">app_registration</span><span class="font-body-md text-body-md">Data Entry</span></a></nav></div></div><div class="p-space-lg mx-space-md mb-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm"><div class="flex items-center justify-between"><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">RELEASE STATUS</span><span class="inline-flex items-center px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-mono-sm text-label-mono-sm">SAMPLE DATA</span></div><div class="flex items-center justify-between"><span class="font-body-sm text-body-sm text-on-surface-variant">Core Database</span><span class="font-label-mono-sm text-label-mono-sm font-semibold text-on-surface">SD 273 (v2024.2)</span></div><div class="pt-space-xs flex flex-col gap-space-xs"><a class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="documentation" href="#"><span class="material-symbols-outlined text-[16px]">description</span><span>Documentation</span></a><a class="flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="research-export-guide" href="#"><span class="material-symbols-outlined text-[16px]">download_for_offline</span><span>Research Export Guide</span></a></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/80 backdrop-blur-xl z-40 px-space-xl flex items-center justify-between gap-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex-1 max-w-2xl"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-space-md text-on-surface-variant text-[20px]">search</span><input class="w-full pl-10 pr-space-lg py-space-xs rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline text-body-sm font-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" placeholder="Search constituencies, polling stations, candidate returns..." type="text"/></div></div><div class="flex items-center gap-space-md"><div class="relative"><select aria-label="Election Year" class="appearance-none bg-surface-container-lowest text-on-surface font-body-sm text-body-sm py-space-xs pl-space-md pr-8 rounded-lg cursor-pointer focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" data-election-select="topbar"><option>2024 General Election</option><option>2020 General Election</option><option>2016 General Election</option><option>2012 General Election</option></select><span class="material-symbols-outlined absolute right-space-xs top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[18px]">expand_more</span></div><div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-sm"><span class="material-symbols-outlined text-primary text-[18px]">dataset</span><span class="font-label-mono-sm text-label-mono-sm font-medium text-on-surface-variant">Dataset:</span><span class="font-label-mono-sm text-label-mono-sm font-semibold text-primary">SD 273</span></div><button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-body-sm text-body-sm hover:bg-primary-container transition-colors shadow-sm" data-export="dataset" type="button"><span class="material-symbols-outlined text-[18px]">file_download</span><span>Export CSV/PDF</span></button><div class="flex items-center gap-space-md pl-space-sm"><div class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">how_to_vote</span></div><div class="hidden xl:flex flex-col text-left"><span class="font-headline-sm text-body-sm font-semibold text-on-surface leading-tight">Group 10 Analyst</span><span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">SD 273 Research Team</span></div></div></div></header><main class="relative pt-16 w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-margin-lg py-margin-md flex flex-col gap-space-xl">
+<!-- Top Meta Context Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm">
+<span class="material-symbols-outlined text-[14px] text-primary">database</span>
+            Academic Project Dataset: SD 273
+          </span>
+<span class="inline-flex items-center gap-1.5 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-mono-sm text-label-mono-sm"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span> Status: Sample entry</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Polling Station Results Entry</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">Record and check ballot counts for one polling station.</p>
+</div>
+</div>
+<!-- Section: Administrative Hierarchy / Linked Selectors -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between border-b border-surface-container-high pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">account_tree</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Administrative Hierarchy &amp; Jurisdiction</span>
+</div>
+</div>
+<!-- Top Row Selectors -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Election -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-mono-sm text-label-mono-sm uppercase text-on-surface-variant" for="select-election">1. Election Type &amp; Cycle</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low text-on-surface font-body-md text-body-md px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer pr-10" data-election-select="page" id="select-election">
+<option selected="">2024 Parliamentary Election</option>
+<option>2020 General Election Archive</option>
+<option>2016 General Election Archive</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Region -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-mono-sm text-label-mono-sm uppercase text-on-surface-variant" for="select-region">2. Administrative Region</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low text-on-surface font-body-md text-body-md px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer pr-10" id="select-region">
+<option selected="">Greater Accra Region (GAR)</option>
+<option>Ashanti Region</option>
+<option>Central Region</option>
+<option>Eastern Region</option>
+<option>Volta Region</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Constituency -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-mono-sm text-label-mono-sm uppercase text-on-surface-variant" for="select-constituency">3. Constituency</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-low text-on-surface font-body-md text-body-md px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer pr-10" id="select-constituency">
+<option selected="">Ablekuma West (Code: ACC-012)</option>
+<option>Ablekuma South</option>
+<option>Ablekuma Central</option>
+<option>Ablekuma North</option>
+<option>Osu Klottey Korle</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Prominent Polling Station Dropdown -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center justify-between">
+<label class="font-label-mono-sm text-label-mono-sm uppercase text-on-surface-variant font-semibold" for="select-ps">Designated Polling Unit</label>
+<span class="inline-flex items-center gap-1 font-label-mono-sm text-label-mono-sm px-space-sm py-0.5 rounded bg-surface-container-highest text-on-surface font-semibold tracking-wider" id="ps-code">Code: ACC-012-042</span>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-primary text-[22px] pointer-events-none">pin_drop</span>
+<select class="w-full appearance-none bg-surface-container-lowest text-on-surface font-headline-sm text-headline-sm pl-12 pr-10 py-space-md rounded-lg focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer shadow-sm" id="select-ps">
+<option selected="">PS 042 - Sample Station 042 (Ablekuma West)</option>
+<option>PS 043 - St. Bernadette Soubirous (Ablekuma West)</option>
+<option>PS 044 - Ebenezer Senior High School (Ablekuma West)</option>
+<option>PS 045 - Sempe Primary School Compound (Ablekuma West)</option>
+</select>
+<span class="material-symbols-outlined absolute right-space-md top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[22px]">expand_more</span>
+</div><p class="font-body-sm text-body-sm text-on-surface-variant" id="ps-status"></p>
+</div>
+</div>
+<!-- Section 1: Station Figures -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between border-b border-surface-container-high pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">fact_check</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Section 1: Registered Electoral Roll Baseline</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xl">
+<!-- Registered Voters -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-lg rounded-xl">
+<div class="flex items-center justify-between"><label class="font-headline-sm text-headline-sm text-on-surface" for="input-registered">Registered Voters</label>
+<span class="material-symbols-outlined text-primary text-[20px]">how_to_reg</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Number of voters on the register for this polling station.</p>
+<div class="relative mt-space-xs">
+<input class="w-full font-label-mono-lg text-label-mono-lg bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" id="input-registered" max="5000" min="1" type="number" value="650"/>
+<span class="absolute right-space-md top-1/2 -translate-y-1/2 font-label-mono-sm text-label-mono-sm text-secondary uppercase">Electors</span>
+</div>
+</div>
+<!-- Rejected Ballots -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-lg rounded-xl">
+<div class="flex items-center justify-between">
+<label class="font-headline-sm text-headline-sm text-on-surface" for="input-rejected">Rejected / Spoiled Ballots</label>
+<span class="material-symbols-outlined text-error text-[20px]">do_not_disturb_on</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ballots that were unmarked, unclear or spoiled.</p>
+<div class="relative mt-space-xs">
+<input class="w-full font-label-mono-lg text-label-mono-lg bg-surface-container-lowest text-on-surface px-space-md py-space-sm rounded-lg focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" id="input-rejected" max="1000" min="0" placeholder="e.g. 6" type="number" value="6"/>
+<span class="absolute right-space-md top-1/2 -translate-y-1/2 font-label-mono-sm text-label-mono-sm text-secondary uppercase">Ballots</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Section 2: Candidate Votes Table -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="p-space-xl flex flex-col md:flex-row md:items-center justify-between gap-space-sm border-b border-surface-container-high">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">badge</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Section 2: Candidate Ballot Allocations</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Enter the votes recorded for each candidate at this polling station.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-low px-space-sm py-1 rounded-md">
+<span class="material-symbols-outlined text-primary text-[16px]">sync</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface-variant">Live Vote-Share Computation</span>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-mono-sm text-label-mono-sm">
+<th class="py-space-md px-space-xl uppercase">Candidate Name</th>
+<th class="py-space-md px-space-md uppercase">Affiliated Party</th>
+<th class="py-space-md px-space-md uppercase text-right w-56">Ballots Received</th>
+<th class="py-space-md px-space-xl uppercase text-right w-48">Live Vote Share %</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high" id="cand-body"></tbody>
+</table>
+</div>
+</div>
+<!-- Section 3: Calculated Summary (Live Metrics & Validation Indicator) -->
+<div class="w-full bg-surface-container-lowest rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between border-b border-surface-container-high pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">calculate</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Section 3: Summary and checks</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">Formula: Cast = Valid + Rejected</span>
+</div>
+<!-- KPI Summary Tiles -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Total Valid Votes -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-lg rounded-xl">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary uppercase font-medium">1. Total Valid Votes</span>
+<div class="flex items-baseline justify-between mt-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface" id="metric-valid-votes">606</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-semibold">Σ Candidate Returns</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Sum of the votes for all candidates.</span>
+</div>
+<!-- Total Ballots Cast -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-lg rounded-xl">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary uppercase font-medium">2. Total Ballots Cast</span>
+<div class="flex items-baseline justify-between mt-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface" id="metric-total-cast">612</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-semibold">Valid + Rejected</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Total paper ballots deposited into ballot box.</span>
+</div>
+<!-- Turnout % -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-lg rounded-xl">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary uppercase font-medium">3. Polling Unit Turnout %</span>
+<div class="flex items-baseline justify-between mt-space-xs">
+<span class="font-display-lg text-display-lg text-primary" id="metric-turnout">94.15%</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary font-semibold">Cast ÷ Electors</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="metric-turnout-note">Participation relative to 650 registered electors.</span>
+</div>
+</div>
+<!-- Dynamic Validation State Indicator -->
+<div class="flex flex-col gap-space-xs" id="validation-container">
+<!-- Default State: Valid -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-primary-fixed/30 text-on-surface" id="validation-valid">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold" id="validation-valid-text">Check passed: Total Ballots Cast (612) ≤ Registered Voters (650)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Valid votes plus rejected ballots cannot exceed registered voters.</span>
+</div>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm uppercase text-primary font-bold px-space-sm py-1 bg-surface-container-lowest rounded-md">PASSED</span>
+</div>
+<!-- Error State (Hidden by default, shown when invalid) -->
+<div class="hidden flex items-center justify-between p-space-md rounded-xl bg-error-container text-on-error-container" id="validation-invalid">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-error text-[24px]">warning</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-error-container font-semibold" id="validation-error-title">
+                Validation Error: Total Ballots Cast exceeds Registered Voters
+              </span>
+<span class="font-body-sm text-body-sm text-on-error-container" id="validation-error-desc">
+                Votes plus rejected ballots cannot exceed registered voters.
+              </span>
+</div>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm uppercase text-error font-bold px-space-sm py-1 bg-surface-container-lowest rounded-md">Reconciliation Breach</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons Bar & Dataset Note -->
+<div class="w-full flex flex-col sm:flex-row items-center justify-between gap-space-md py-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[18px]">info</span>
+<span class="font-body-sm text-body-sm">Sample dataset for academic project. Internal research release SD 273.</span>
+</div>
+<div class="flex items-center gap-space-md w-full sm:w-auto justify-end">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-body-md text-body-md transition-colors flex items-center gap-space-xs" id="btn-reset" type="button">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset Form</span>
+</button>
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container-low font-body-md text-body-md shadow-sm transition-colors" id="btn-cancel" type="button">
+<span>Cancel</span>
+</button>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary hover:bg-primary-container font-headline-sm text-headline-sm shadow-sm transition-colors flex items-center gap-space-xs" id="btn-save" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>Save Results</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main></div>
+<template id="tpl-cand"><tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-space-md px-space-xl">
+<div class="flex items-center gap-space-md">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest flex items-center justify-center font-label-mono-md text-label-mono-md font-semibold text-secondary" data-f="initials">
+                    EA
+                  </div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface" data-f="name">Emmanuel Addo-Quaye</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" data-f="sub">Parliamentary Nominee</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant font-label-mono-sm text-label-mono-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary" data-f="pdot"></span><span data-f="party">Convention People's Party (CPP)</span></span>
+</td>
+<td class="py-space-md px-space-md text-right">
+<div class="relative inline-block w-40">
+<input class="candidate-input w-full font-label-mono-lg text-label-mono-lg text-right bg-surface-container-low text-on-surface px-space-md py-space-xs rounded-lg focus:outline-none focus:ring-1 focus:ring-primary shadow-sm" data-f="input" min="0" type="number"/>
+</div>
+</td>
+<td class="py-space-md px-space-xl text-right">
+<div class="flex flex-col items-end gap-1">
+<span class="font-label-mono-md text-label-mono-md font-semibold text-on-surface" data-f="share">1.32%</span>
+<div class="w-28 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-300" data-f="bar" style="width: 1.32%;"></div>
+</div>
+</div>
+</td>
+</tr></template><script src="/static/js/common.js"></script><script src="/static/js/data_entry.js"></script></body></html>
